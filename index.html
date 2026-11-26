@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+
+    <!-- Connect external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">✦ PromptCheck</div>
+        <p>Learn to write better AI prompts</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h1>AI Prompt Quality Checker</h1>
+            <p>
+                Analyze your prompt and discover how to make it clearer,
+                more effective, and more complete.
+            </p>
+        </section>
+
+        <div class="dashboard">
+
+            <!-- Left section: Prompt input -->
+            <section class="card input-card">
+                <div class="card-heading">
+                    <h2>✏️ Your Prompt</h2>
+                    <span class="tag">Input</span>
+                </div>
+
+                <label for="promptInput">
+                    Enter or paste your AI prompt below
+                </label>
+
+                <textarea
+                    id="promptInput"
+                    placeholder="Example: Act as a teacher and explain Artificial Intelligence to first-year college students in simple English. Keep the explanation under 150 words and use bullet points."
+                ></textarea>
+
+                <div class="word-count">
+                    <span id="wordCount">0 words</span>
+                </div>
+
+                <div class="button-group">
+                    <button id="checkBtn" class="btn btn-primary">
+                        🔍 Check Prompt
+                    </button>
+
+                    <button id="sampleBtn" class="btn btn-secondary">
+                        📄 Load Sample Prompt
+                    </button>
+
+                    <button id="clearBtn" class="btn btn-clear">
+                        ↺ Clear
+                    </button>
+                </div>
+
+                <div id="errorMessage" class="error-message" role="alert"></div>
+
+                <div class="tip-box">
+                    <strong>💡 Tip:</strong>
+                    A good prompt includes a role, task, context,
+                    constraints, and output format.
+                </div>
+            </section>
+
+            <!-- Right section: Analysis results -->
+            <section class="card result-card">
+
+                <div class="card-heading">
+                    <h2>📊 Prompt Analysis</h2>
+                    <span class="tag result-tag">Results</span>
+                </div>
+
+                <!-- Score display -->
+                <div class="score-section">
+                    <div class="score-circle">
+                        <span id="scoreValue">0</span>
+                        <small>/ 100</small>
+                    </div>
+
+                    <h3 id="ratingText">Your score will appear here</h3>
+                    <p id="ratingDescription">
+                        Enter a prompt and click Check Prompt to begin.
+                    </p>
+                </div>
+
+                <!-- Animated progress bar -->
+                <div class="progress-section">
+                    <div class="progress-label">
+                        <span>Prompt Quality Score</span>
+                        <span id="progressPercent">0%</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="progressBar" class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Component results -->
+                <div class="component-section">
+                    <h3>Prompt Components</h3>
+
+                    <div id="resultsList" class="results-list">
+                        <div class="placeholder-result">
+                            <span>📝</span>
+                            <p>Your analysis will appear here.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Improvement suggestions -->
+                <div class="suggestion-section">
+                    <h3>💡 Improvement Suggestions</h3>
+
+                    <div id="suggestionsList">
+                        <p class="suggestion-placeholder">
+                            Suggestions will appear after analysis.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+
+        <footer>
+            <p>Made for students to practice Prompt Engineering ✨</p>
+        </footer>
+
+    </main>
+
+    <!-- Connect external JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
